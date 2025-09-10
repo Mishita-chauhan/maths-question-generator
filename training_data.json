@@ -1,0 +1,614 @@
+[
+  {
+    "text": "Generate a medium Class 11 Mathematics question: Evaluate: \u222b(x * e^x) / (x + 2)^2 dx from 0 to 1 OR Solve the following differential equation: dy/dx = e^(x+y) + x^2 * e^y<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: medium | Marks: 2 | Question: Evaluate: \u222b(x * e^x) / (x + 2)^2 dx from 0 to 1 OR Solve the following differential equation: dy/dx = e^(x+y) + x^2 * e^y<|endoftext|>"
+  },
+  {
+    "text": "Generate a medium Class 11 Mathematics question: Find the present value of a perpetuity of \u20b9 18,000 payable at the end of 6 months, if the money is worth 8% p.a. compounded semi-annually.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: medium | Marks: 2 | Question: Find the present value of a perpetuity of \u20b9 18,000 payable at the end of 6 months, if the money is worth 8% p.a. compounded semi-annually.<|endoftext|>"
+  },
+  {
+    "text": "Generate a medium Class 11 Mathematics question: Find the effective rate which is equivalent to nominal rate of 10% p.a. compounded monthly. [Given that : (1\u00b700833)\u00b9\u00b2 = 1\u00b71047] OR Abhay bought a mobile phone for \u20b9 30,000. The mobile phone is estimated to have a scrap value of \u20b9 3,000 after a span of 3 years. Using the linear depreciation method, find the book value of the mobile phone at the end of 2 years.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: medium | Marks: 2 | Question: Find the effective rate which is equivalent to nominal rate of 10% p.a. compounded monthly. [Given that : (1\u00b700833)\u00b9\u00b2 = 1\u00b71047] OR Abhay bought a mobile phone for \u20b9 30,000. The mobile phone is estimated to have a scrap value of \u20b9 3,000 after a span of 3 years. Using the linear depreciation method, find the book value of the mobile phone at the end of 2 years.<|endoftext|>"
+  },
+  {
+    "text": "Generate a medium Class 11 Mathematics question: Consider the following hypothesis : H\u2080 : \u03bc = 35, H\u2081 : \u03bc \u2260 35. A sample of 81 items is taken whose mean is 37\u00b75 and the standard deviation is 5. Test the hypothesis at 5% level of significance. [Given : Critical value of Z for a two-tailed test at 5% level of significance is 1\u00b796]<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: medium | Marks: 2 | Question: Consider the following hypothesis : H\u2080 : \u03bc = 35, H\u2081 : \u03bc \u2260 35. A sample of 81 items is taken whose mean is 37\u00b75 and the standard deviation is 5. Test the hypothesis at 5% level of significance. [Given : Critical value of Z for a two-tailed test at 5% level of significance is 1\u00b796]<|endoftext|>"
+  },
+  {
+    "text": "Generate a medium Class 11 Mathematics question: Maximize z = 3x + 4y, if possible, subject to the constraints : x - y \u2264 1, x + y \u2265 0, x, y \u2265 0<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: medium | Marks: 2 | Question: Maximize z = 3x + 4y, if possible, subject to the constraints : x - y \u2264 1, x + y \u2265 0, x, y \u2265 0<|endoftext|>"
+  },
+  {
+    "text": "Generate a medium Class 11 Mathematics question: The supply function of a commodity is 100p = (x + 20)\u00b2. Find the Producer Surplus (PS), when the market price is \u20b9 25. OR Find : \u222b(x\u00b2 + 1) / (x\u00b2 + 3x + 2) dx<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: medium | Marks: 3 | Question: The supply function of a commodity is 100p = (x + 20)\u00b2. Find the Producer Surplus (PS), when the market price is \u20b9 25. OR Find : \u222b(x\u00b2 + 1) / (x\u00b2 + 3x + 2) dx<|endoftext|>"
+  },
+  {
+    "text": "Generate a medium Class 11 Mathematics question: Fit a straight line trend by the method of least squares and find the trend value for the year 2008 for the following data: Year: 2001, 2002, 2003, 2004, 2005, 2006, 2007; Production (in lakh tonnes): 30, 35, 36, 32, 37, 40, 36<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: medium | Marks: 3 | Question: Fit a straight line trend by the method of least squares and find the trend value for the year 2008 for the following data: Year: 2001, 2002, 2003, 2004, 2005, 2006, 2007; Production (in lakh tonnes): 30, 35, 36, 32, 37, 40, 36<|endoftext|>"
+  },
+  {
+    "text": "Generate a medium Class 11 Mathematics question: Ten cartons are taken at random from an automatic packing machine. The mean net weight of the ten cartons is 11\u00b78 kg and standard deviation is 0\u00b715 kg. Does the sample mean differ significantly from the intended mean of 12 kg? [Given that for d.f. = 9, t\u2080\u00b7\u2080\u2085 = 2\u00b726]<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: medium | Marks: 3 | Question: Ten cartons are taken at random from an automatic packing machine. The mean net weight of the ten cartons is 11\u00b78 kg and standard deviation is 0\u00b715 kg. Does the sample mean differ significantly from the intended mean of 12 kg? [Given that for d.f. = 9, t\u2080\u00b7\u2080\u2085 = 2\u00b726]<|endoftext|>"
+  },
+  {
+    "text": "Generate a medium Class 11 Mathematics question: Madhu exchanged her old car valued at \u20b9 1,50,000 with a new one priced at \u20b9 6,50,000. She paid \u20b9 x as down payment and the balance in 20 monthly equal instalments of \u20b9 21,000 each. The rate of interest offered to her is 9% p.a. Find the value of x. [Given that : (1\u00b70075)\u207b\u00b2\u2070 = 0\u00b786118985]<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: medium | Marks: 3 | Question: Madhu exchanged her old car valued at \u20b9 1,50,000 with a new one priced at \u20b9 6,50,000. She paid \u20b9 x as down payment and the balance in 20 monthly equal instalments of \u20b9 21,000 each. The rate of interest offered to her is 9% p.a. Find the value of x. [Given that : (1\u00b70075)\u207b\u00b2\u2070 = 0\u00b786118985]<|endoftext|>"
+  },
+  {
+    "text": "Generate a difficult Class 11 Mathematics question: In a certain culture of bacteria, the rate of increase of bacteria is proportional to the number present. It is found that there are 10,000 bacteria at the end of 3 hours and 40,000 bacteria at the end of 5 hours. Determine the number of bacteria present in the beginning.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: difficult | Marks: 4 | Question: In a certain culture of bacteria, the rate of increase of bacteria is proportional to the number present. It is found that there are 10,000 bacteria at the end of 3 hours and 40,000 bacteria at the end of 5 hours. Determine the number of bacteria present in the beginning.<|endoftext|>"
+  },
+  {
+    "text": "Generate a difficult Class 11 Mathematics question: A machine costing \u20b9 2,00,000 has effective life of 7 years and its scrap value is \u20b9 30,000. What amount should the company put into a sinking fund earning 5% p.a., so that it can replace the machine after its usual life? Assume that a new machine will cost \u20b9 3,00,000 after 7 years. [Given that : (1\u00b705)\u2077 = 1\u00b7407]<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: difficult | Marks: 4 | Question: A machine costing \u20b9 2,00,000 has effective life of 7 years and its scrap value is \u20b9 30,000. What amount should the company put into a sinking fund earning 5% p.a., so that it can replace the machine after its usual life? Assume that a new machine will cost \u20b9 3,00,000 after 7 years. [Given that : (1\u00b705)\u2077 = 1\u00b7407]<|endoftext|>"
+  },
+  {
+    "text": "Generate a difficult Class 11 Mathematics question: A start-up company invested \u20b9 3,00,000 in shares for 5 years. The value of this investment was \u20b9 3,50,000 at the end of second year, \u20b9 3,80,000 at the end of third year and on maturity, the final value stood at \u20b9 4,50,000. Calculate the Compound Annual Growth Rate (CAGR) on the investment. [Given that : (1\u00b75)\u00b9/\u2075 = 1\u00b7084]<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: difficult | Marks: 4 | Question: A start-up company invested \u20b9 3,00,000 in shares for 5 years. The value of this investment was \u20b9 3,50,000 at the end of second year, \u20b9 3,80,000 at the end of third year and on maturity, the final value stood at \u20b9 4,50,000. Calculate the Compound Annual Growth Rate (CAGR) on the investment. [Given that : (1\u00b75)\u00b9/\u2075 = 1\u00b7084]<|endoftext|>"
+  },
+  {
+    "text": "Generate a difficult Class 11 Mathematics question: A dietician wishes to mix two types of foods F\u2081 and F\u2082 in such a way that the vitamin content of the mixture contains at least 8 units of vitamin A and 10 units of vitamin C. Food F\u2081 contains 2 units/kg of vitamin A and 1 unit/kg of vitamin C, while Food F\u2082 contains 1 unit/kg of vitamin A and 2 units/kg of vitamin C. It costs \u20b9 5 per kg to purchase Food F\u2081 and \u20b9 7 per kg to purchase Food F\u2082. (a) To find out the minimum cost of such a mixture, formulate the above problem as a LPP. (b) Determine the minimum cost of the mixture.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: difficult | Marks: 4 | Question: A dietician wishes to mix two types of foods F\u2081 and F\u2082 in such a way that the vitamin content of the mixture contains at least 8 units of vitamin A and 10 units of vitamin C. Food F\u2081 contains 2 units/kg of vitamin A and 1 unit/kg of vitamin C, while Food F\u2082 contains 1 unit/kg of vitamin A and 2 units/kg of vitamin C. It costs \u20b9 5 per kg to purchase Food F\u2081 and \u20b9 7 per kg to purchase Food F\u2082. (a) To find out the minimum cost of such a mixture, formulate the above problem as a LPP. (b) Determine the minimum cost of the mixture.<|endoftext|>"
+  },
+  {
+    "text": "Generate a easy Class 11 Mathematics question: In a 1 km race, player P beats player Q by 18 metres or 9 seconds. What is P\u2019s time to complete the race? (A) 512 seconds (B) 502 seconds (C) 491 seconds (D) 481 seconds<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: easy | Marks: 1 | Question: In a 1 km race, player P beats player Q by 18 metres or 9 seconds. What is P\u2019s time to complete the race? (A) 512 seconds (B) 502 seconds (C) 491 seconds (D) 481 seconds<|endoftext|>"
+  },
+  {
+    "text": "Generate a easy Class 11 Mathematics question: If x > y and z < 0, then : (A) xz > yz (B) xz \u2265 yz (C) x/z > y/z (D) x/z < y/z<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: easy | Marks: 1 | Question: If x > y and z < 0, then : (A) xz > yz (B) xz \u2265 yz (C) x/z > y/z (D) x/z < y/z<|endoftext|>"
+  },
+  {
+    "text": "Generate a easy Class 11 Mathematics question: If AB = A and BA = B, then (B\u00b2 + B) equals : (A) 2A (B) O (C) 2I (D) 2B<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: easy | Marks: 1 | Question: If AB = A and BA = B, then (B\u00b2 + B) equals : (A) 2A (B) O (C) 2I (D) 2B<|endoftext|>"
+  },
+  {
+    "text": "Generate a easy Class 11 Mathematics question: The value of the given determinant \u0394 is : (A) 0 (B) 1 (C) \u2013 3 (D) \u201315<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: easy | Marks: 1 | Question: The value of the given determinant \u0394 is : (A) 0 (B) 1 (C) \u2013 3 (D) \u201315<|endoftext|>"
+  },
+  {
+    "text": "Generate a easy Class 11 Mathematics question: If y = e^(-2x), then d\u00b3y/dx\u00b3 is equal to : (A) 2e^(-2x) (B) e^(-4x) (C) 4e^(-4x) (D) \u2013 8e^(-2x)<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: easy | Marks: 1 | Question: If y = e^(-2x), then d\u00b3y/dx\u00b3 is equal to : (A) 2e^(-2x) (B) e^(-4x) (C) 4e^(-4x) (D) \u2013 8e^(-2x)<|endoftext|>"
+  },
+  {
+    "text": "Generate a easy Class 11 Mathematics question: The function f(x) = x\u00b2 - x + 1 is : (A) increasing in (0, 1) (B) decreasing in (0, 1) (C) increasing in (0, 1/2) and decreasing in (1/2, 1) (D) increasing in (1/2, 1) and decreasing in (0, 1/2)<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: easy | Marks: 1 | Question: The function f(x) = x\u00b2 - x + 1 is : (A) increasing in (0, 1) (B) decreasing in (0, 1) (C) increasing in (0, 1/2) and decreasing in (1/2, 1) (D) increasing in (1/2, 1) and decreasing in (0, 1/2)<|endoftext|>"
+  },
+  {
+    "text": "Generate a easy Class 11 Mathematics question: The order and the degree of the differential equation (y - x log(y/x)) dx - 2x dy = 0 are respectively : (A) 1, 1 (B) 1, 2 (C) 2, 1 (D) 1, not defined<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: easy | Marks: 1 | Question: The order and the degree of the differential equation (y - x log(y/x)) dx - 2x dy = 0 are respectively : (A) 1, 1 (B) 1, 2 (C) 2, 1 (D) 1, not defined<|endoftext|>"
+  },
+  {
+    "text": "Generate a easy Class 11 Mathematics question: A fair coin is tossed twice and outcomes are noted. If the random variable X represents the number of heads that appeared in the experiment, then the mathematical expectation of X is : (A) 1 (B) 1/2 (C) 1/4 (D) 1<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: easy | Marks: 1 | Question: A fair coin is tossed twice and outcomes are noted. If the random variable X represents the number of heads that appeared in the experiment, then the mathematical expectation of X is : (A) 1 (B) 1/2 (C) 1/4 (D) 1<|endoftext|>"
+  },
+  {
+    "text": "Generate a easy Class 11 Mathematics question: What time will it be after 1275 hours, if the present time is 9:00 p.m.? (A) 11 p.m. (B) 12 p.m. (C) 9 p.m. (D) 9 a.m.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: easy | Marks: 1 | Question: What time will it be after 1275 hours, if the present time is 9:00 p.m.? (A) 11 p.m. (B) 12 p.m. (C) 9 p.m. (D) 9 a.m.<|endoftext|>"
+  },
+  {
+    "text": "Generate a easy Class 11 Mathematics question: If for a Poisson variate X, P(X = k) = P(X = k + 1), then the variance of X is : (A) k \u2013 1 (B) k (C) k + 1 (D) k + 2<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: easy | Marks: 1 | Question: If for a Poisson variate X, P(X = k) = P(X = k + 1), then the variance of X is : (A) k \u2013 1 (B) k (C) k + 1 (D) k + 2<|endoftext|>"
+  },
+  {
+    "text": "Generate a easy Class 11 Mathematics question: If the calculated value of |t| < t_v(\u03b1) (critical value of t), then the null hypothesis : (A) is rejected. (B) is accepted. (C) is neither accepted nor rejected. (D) cannot be determined.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: easy | Marks: 1 | Question: If the calculated value of |t| < t_v(\u03b1) (critical value of t), then the null hypothesis : (A) is rejected. (B) is accepted. (C) is neither accepted nor rejected. (D) cannot be determined.<|endoftext|>"
+  },
+  {
+    "text": "Generate a easy Class 11 Mathematics question: For testing the significance of difference between the means of two independent samples, the degree of freedom (v) is taken as : (A) n\u2081 \u2013 n\u2082 + 2 (B) n\u2081 \u2013 n\u2082 \u2013 2 (C) n\u2081 + n\u2082 \u2013 2 (D) n\u2081 + n\u2082 + 2<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: easy | Marks: 1 | Question: For testing the significance of difference between the means of two independent samples, the degree of freedom (v) is taken as : (A) n\u2081 \u2013 n\u2082 + 2 (B) n\u2081 \u2013 n\u2082 \u2013 2 (C) n\u2081 + n\u2082 \u2013 2 (D) n\u2081 + n\u2082 + 2<|endoftext|>"
+  },
+  {
+    "text": "Generate a easy Class 11 Mathematics question: For the given values 23, 32, 40, 47, 58, 33, 42; the 5-yearly moving averages are : (A) 38, 40, 42 (B) 40, 42, 44 (C) 40, 42, 46 (D) 42, 44, 46<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: easy | Marks: 1 | Question: For the given values 23, 32, 40, 47, 58, 33, 42; the 5-yearly moving averages are : (A) 38, 40, 42 (B) 40, 42, 44 (C) 40, 42, 46 (D) 42, 44, 46<|endoftext|>"
+  },
+  {
+    "text": "Generate a easy Class 11 Mathematics question: Using flat rate method, the EMI to repay a loan of \u20b9 20,000 in 2.5 years at an interest rate of 8% p.a. is : (A) \u20b9 700 (B) \u20b9 800 (C) \u20b9 900 (D) \u20b9 1000<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: easy | Marks: 1 | Question: Using flat rate method, the EMI to repay a loan of \u20b9 20,000 in 2.5 years at an interest rate of 8% p.a. is : (A) \u20b9 700 (B) \u20b9 800 (C) \u20b9 900 (D) \u20b9 1000<|endoftext|>"
+  },
+  {
+    "text": "Generate a easy Class 11 Mathematics question: A mobile phone costs \u20b9 12,000 and its scrap value after a useful life of 3 years is \u20b9 3,000. Then, the book value of the mobile phone at the end of 2 years is : (A) \u20b9 3,000 (B) \u20b9 6,000 (C) \u20b9 5,000 (D) \u20b9 7,000<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: easy | Marks: 1 | Question: A mobile phone costs \u20b9 12,000 and its scrap value after a useful life of 3 years is \u20b9 3,000. Then, the book value of the mobile phone at the end of 2 years is : (A) \u20b9 3,000 (B) \u20b9 6,000 (C) \u20b9 5,000 (D) \u20b9 7,000<|endoftext|>"
+  },
+  {
+    "text": "Generate a easy Class 11 Mathematics question: What sum of money should be deposited at the end of every 6 months to accumulate \u20b9 50,000 in 8 years, if money is worth 6% p.a. compounded semi-annually? [Given : (1\u00b703)\u00b9\u2076 = 1\u00b76047] (A) \u20b9 3,432\u00b753 (B) \u20b9 2,783\u00b708 (C) \u20b9 2,480\u00b757 (D) \u20b9 2,149\u00b793<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: easy | Marks: 1 | Question: What sum of money should be deposited at the end of every 6 months to accumulate \u20b9 50,000 in 8 years, if money is worth 6% p.a. compounded semi-annually? [Given : (1\u00b703)\u00b9\u2076 = 1\u00b76047] (A) \u20b9 3,432\u00b753 (B) \u20b9 2,783\u00b708 (C) \u20b9 2,480\u00b757 (D) \u20b9 2,149\u00b793<|endoftext|>"
+  },
+  {
+    "text": "Generate a easy Class 11 Mathematics question: The graph of the inequation 2x + 3y > 6 is the : (A) entire XOY-plane (B) half-plane that contains the origin (C) half-plane that neither contains the origin nor the points on the line 2x + 3y = 6 (D) whole XOY-plane excluding the points on the line 2x + 3y = 6<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: easy | Marks: 1 | Question: The graph of the inequation 2x + 3y > 6 is the : (A) entire XOY-plane (B) half-plane that contains the origin (C) half-plane that neither contains the origin nor the points on the line 2x + 3y = 6 (D) whole XOY-plane excluding the points on the line 2x + 3y = 6<|endoftext|>"
+  },
+  {
+    "text": "Generate a easy Class 11 Mathematics question: In an LPP, if the objective function Z = ax + by has same maximum value on two corner points of the feasible region, then the number of points at which maximum value of Z occurs is : (A) 0 (B) 2 (C) finite (D) infinite<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: easy | Marks: 1 | Question: In an LPP, if the objective function Z = ax + by has same maximum value on two corner points of the feasible region, then the number of points at which maximum value of Z occurs is : (A) 0 (B) 2 (C) finite (D) infinite<|endoftext|>"
+  },
+  {
+    "text": "Generate a easy Class 11 Mathematics question: The present value of a perpetuity of \u20b9 R payable at the end of each payment period, when the money is worth i per period, is given by : (A) Ri (B) R + R/i (C) R/i (D) R - Ri<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: easy | Marks: 1 | Question: The present value of a perpetuity of \u20b9 R payable at the end of each payment period, when the money is worth i per period, is given by : (A) Ri (B) R + R/i (C) R/i (D) R - Ri<|endoftext|>"
+  },
+  {
+    "text": "Generate a easy Class 11 Mathematics question: The effective rate which is equivalent to nominal rate of 10% p.a. compounded quarterly is : (A) 10\u00b725% (B) 10\u00b738% (C) 10\u00b747% (D) 10\u00b753%<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: easy | Marks: 1 | Question: The effective rate which is equivalent to nominal rate of 10% p.a. compounded quarterly is : (A) 10\u00b725% (B) 10\u00b738% (C) 10\u00b747% (D) 10\u00b753%<|endoftext|>"
+  },
+  {
+    "text": "Generate a easy Class 11 Mathematics question: Region represented by x \u2265 0, y \u2265 0 lies in (A) I quadrant (B) II quadrant (C) III quadrant (D) IV quadrant<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: easy | Marks: 1 | Question: Region represented by x \u2265 0, y \u2265 0 lies in (A) I quadrant (B) II quadrant (C) III quadrant (D) IV quadrant<|endoftext|>"
+  },
+  {
+    "text": "Generate a easy Class 11 Mathematics question: The A.M. of 4 and another number is 10. Find the other number.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: easy | Marks: 1 | Question: The A.M. of 4 and another number is 10. Find the other number.<|endoftext|>"
+  },
+  {
+    "text": "Generate a easy Class 11 Mathematics question: Write the first three terms of the sequence a_n = (-1)^(n-1) * 5^(n+1).<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: easy | Marks: 1 | Question: Write the first three terms of the sequence a_n = (-1)^(n-1) * 5^(n+1).<|endoftext|>"
+  },
+  {
+    "text": "Generate a easy Class 11 Mathematics question: Find the modulus of (i + 1) / (1 - i).<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: easy | Marks: 1 | Question: Find the modulus of (i + 1) / (1 - i).<|endoftext|>"
+  },
+  {
+    "text": "Generate a easy Class 11 Mathematics question: Find the equation of circle passing through (-7, 1) having center at (-4, -3).<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: easy | Marks: 1 | Question: Find the equation of circle passing through (-7, 1) having center at (-4, -3).<|endoftext|>"
+  },
+  {
+    "text": "Generate a easy Class 11 Mathematics question: Find the eccentricity of the ellipse 9x\u00b2 + 4y\u00b2 = 36.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: easy | Marks: 1 | Question: Find the eccentricity of the ellipse 9x\u00b2 + 4y\u00b2 = 36.<|endoftext|>"
+  },
+  {
+    "text": "Generate a easy Class 11 Mathematics question: Find the value of (8! / (6! * 2!)) + (1 / 7!) = x / 8!.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: easy | Marks: 1 | Question: Find the value of (8! / (6! * 2!)) + (1 / 7!) = x / 8!.<|endoftext|>"
+  },
+  {
+    "text": "Generate a easy Class 11 Mathematics question: A function f is defined by f(x)=2x-5, find f(7).<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: easy | Marks: 1 | Question: A function f is defined by f(x)=2x-5, find f(7).<|endoftext|>"
+  },
+  {
+    "text": "Generate a easy Class 11 Mathematics question: Write the range of the function f = {(1,3), (2,5), (3,5)}.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: easy | Marks: 1 | Question: Write the range of the function f = {(1,3), (2,5), (3,5)}.<|endoftext|>"
+  },
+  {
+    "text": "Generate a medium Class 11 Mathematics question: If A = [[1, 0], [-1, 7]], find the value of k such that A\u00b2 \u2013 8A + kI = 0.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: medium | Marks: 2 | Question: If A = [[1, 0], [-1, 7]], find the value of k such that A\u00b2 \u2013 8A + kI = 0.<|endoftext|>"
+  },
+  {
+    "text": "Generate a medium Class 11 Mathematics question: Using Cramer\u2019s rule, solve the following system of equations: 2x\u2081 + 3x\u2082 = 5, 11x\u2081 \u2013 5x\u2082 = 6.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: medium | Marks: 2 | Question: Using Cramer\u2019s rule, solve the following system of equations: 2x\u2081 + 3x\u2082 = 5, 11x\u2081 \u2013 5x\u2082 = 6.<|endoftext|>"
+  },
+  {
+    "text": "Generate a medium Class 11 Mathematics question: Find the solution to the following linear programming problem (if it exists) graphically: Maximize Z = x + y subject to the constraints x \u2013 y \u2264 \u20131, \u2013x + y \u2264 0, x, y \u2265 0.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: medium | Marks: 2 | Question: Find the solution to the following linear programming problem (if it exists) graphically: Maximize Z = x + y subject to the constraints x \u2013 y \u2264 \u20131, \u2013x + y \u2264 0, x, y \u2265 0.<|endoftext|>"
+  },
+  {
+    "text": "Generate a medium Class 11 Mathematics question: At 6% p.a., compounded quarterly, find the present value of a perpetuity of \u20b9 600 payable at the end of each quarter.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: medium | Marks: 2 | Question: At 6% p.a., compounded quarterly, find the present value of a perpetuity of \u20b9 600 payable at the end of each quarter.<|endoftext|>"
+  },
+  {
+    "text": "Generate a medium Class 11 Mathematics question: Assume an investment\u2019s starting value is \u20b9 20,000 and it grows to \u20b9 50,000 in 3 years. Calculate CAGR (Compounded Annual Growth Rate) [Use : (2\u00b75)^(1/3) = 1\u00b7355].<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: medium | Marks: 2 | Question: Assume an investment\u2019s starting value is \u20b9 20,000 and it grows to \u20b9 50,000 in 3 years. Calculate CAGR (Compounded Annual Growth Rate) [Use : (2\u00b75)^(1/3) = 1\u00b7355].<|endoftext|>"
+  },
+  {
+    "text": "Generate a medium Class 11 Mathematics question: Two pipes A and B can fill a tank in 24 minutes and 32 minutes respectively. If both the pipes are opened simultaneously, after how much time should B be closed so that the tank is full in 18 minutes? OR In a one-kilometre race, A beats B by 30 seconds and B beats C by 15 seconds. If A beats C by 180 metres, then find the time taken by A to run 1 kilometre.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: medium | Marks: 2 | Question: Two pipes A and B can fill a tank in 24 minutes and 32 minutes respectively. If both the pipes are opened simultaneously, after how much time should B be closed so that the tank is full in 18 minutes? OR In a one-kilometre race, A beats B by 30 seconds and B beats C by 15 seconds. If A beats C by 180 metres, then find the time taken by A to run 1 kilometre.<|endoftext|>"
+  },
+  {
+    "text": "Generate a medium Class 11 Mathematics question: Solve for x : (x + 3) / (x - 2) \u2264 2.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: medium | Marks: 2 | Question: Solve for x : (x + 3) / (x - 2) \u2264 2.<|endoftext|>"
+  },
+  {
+    "text": "Generate a medium Class 11 Mathematics question: A particle moves along the curve 6y = x\u00b3 + 2. Find the points on the curve at which the ordinate is changing 8 times as fast as abscissa.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: medium | Marks: 2 | Question: A particle moves along the curve 6y = x\u00b3 + 2. Find the points on the curve at which the ordinate is changing 8 times as fast as abscissa.<|endoftext|>"
+  },
+  {
+    "text": "Generate a medium Class 11 Mathematics question: Suppose 2% of the items made by a factory are defective. Find the probability that there are 3 defective items in a sample of 100 items selected at random. (Given e\u207b\u00b2 = 0\u00b7135).<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: medium | Marks: 2 | Question: Suppose 2% of the items made by a factory are defective. Find the probability that there are 3 defective items in a sample of 100 items selected at random. (Given e\u207b\u00b2 = 0\u00b7135).<|endoftext|>"
+  },
+  {
+    "text": "Generate a medium Class 11 Mathematics question: A container has 50 litres of juice in it. 5 litres of juice is taken out and is replaced by 5 litres of water. This process is repeated 4 more times. Determine the quantity of juice in the container after final replacement. [Use (0\u00b79)\u2075 = 0\u00b759049].<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: medium | Marks: 3 | Question: A container has 50 litres of juice in it. 5 litres of juice is taken out and is replaced by 5 litres of water. This process is repeated 4 more times. Determine the quantity of juice in the container after final replacement. [Use (0\u00b79)\u2075 = 0\u00b759049].<|endoftext|>"
+  },
+  {
+    "text": "Generate a medium Class 11 Mathematics question: Evaluate: \u222b x\u00b2 dx from 0 to 2 and hence show the region on the graph whose area it represents.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: medium | Marks: 3 | Question: Evaluate: \u222b x\u00b2 dx from 0 to 2 and hence show the region on the graph whose area it represents.<|endoftext|>"
+  },
+  {
+    "text": "Generate a medium Class 11 Mathematics question: Find the differential equation of all circles in the first quadrant which touches both the coordinate axes.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: medium | Marks: 3 | Question: Find the differential equation of all circles in the first quadrant which touches both the coordinate axes.<|endoftext|>"
+  },
+  {
+    "text": "Generate a medium Class 11 Mathematics question: Given that the scores of a set of candidates on an IQ test are normally distributed. If the IQ test has a mean of 100 and a standard deviation of 10, determine the probability that a candidate who takes the test will score between 90 and 110. [Given P(Z < 1) = 0\u00b78413 and P(Z < \u20131) = 0\u00b71587].<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: medium | Marks: 3 | Question: Given that the scores of a set of candidates on an IQ test are normally distributed. If the IQ test has a mean of 100 and a standard deviation of 10, determine the probability that a candidate who takes the test will score between 90 and 110. [Given P(Z < 1) = 0\u00b78413 and P(Z < \u20131) = 0\u00b71587].<|endoftext|>"
+  },
+  {
+    "text": "Generate a medium Class 11 Mathematics question: The mean weekly sales of a 4-wheeler was 50 units per agency in 20 agencies. After an advertising campaign, the mean weekly sales increased to 55 units per agency with standard deviation of 10 units. Test whether the advertising campaign was successful. [Given \u221a5 = 2.24, t\u2081\u2089(0.05) = 1.729].<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: medium | Marks: 3 | Question: The mean weekly sales of a 4-wheeler was 50 units per agency in 20 agencies. After an advertising campaign, the mean weekly sales increased to 55 units per agency with standard deviation of 10 units. Test whether the advertising campaign was successful. [Given \u221a5 = 2.24, t\u2081\u2089(0.05) = 1.729].<|endoftext|>"
+  },
+  {
+    "text": "Generate a medium Class 11 Mathematics question: A recent accounting graduate opened a new business and installed a computer system that costs \u20b9 45,200. The computer system will be depreciated linearly over 3 years and will have a scrap value of \u20b9 0. (i) What is the rate of depreciation? (ii) Give a linear equation that describes the computer system\u2019s book value at the end of t-th year, where 0 \u2264 t \u2264 3. (iii) What will be the computer system\u2019s book value at the end of the first year and a half? OR Find the effective rate which is equivalent to normal rate of 10% p.a. compounded: (i) semi-annually. (ii) quarterly. [Given (1\u00b705)\u00b2 = 1\u00b71025, (1\u00b7025)\u2074 = 1\u00b71038].<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: medium | Marks: 3 | Question: A recent accounting graduate opened a new business and installed a computer system that costs \u20b9 45,200. The computer system will be depreciated linearly over 3 years and will have a scrap value of \u20b9 0. (i) What is the rate of depreciation? (ii) Give a linear equation that describes the computer system\u2019s book value at the end of t-th year, where 0 \u2264 t \u2264 3. (iii) What will be the computer system\u2019s book value at the end of the first year and a half? OR Find the effective rate which is equivalent to normal rate of 10% p.a. compounded: (i) semi-annually. (ii) quarterly. [Given (1\u00b705)\u00b2 = 1\u00b71025, (1\u00b7025)\u2074 = 1\u00b71038].<|endoftext|>"
+  },
+  {
+    "text": "Generate a medium Class 11 Mathematics question: A bottle is full of dettol. One-third of its dettol is taken away and an equal amount of water is poured into the bottle to fill it again. This operation is repeated three times. Find the final ratio of dettol to water in the bottle. OR A pipe A can fill a tank in 3 hours. There are two outlet pipes B and C from the tank which can empty it in 7 and 10 hours respectively. It all the three pipes are opened simultaneously, how long will it take to fill the tank?<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: medium | Marks: 3 | Question: A bottle is full of dettol. One-third of its dettol is taken away and an equal amount of water is poured into the bottle to fill it again. This operation is repeated three times. Find the final ratio of dettol to water in the bottle. OR A pipe A can fill a tank in 3 hours. There are two outlet pipes B and C from the tank which can empty it in 7 and 10 hours respectively. It all the three pipes are opened simultaneously, how long will it take to fill the tank?<|endoftext|>"
+  },
+  {
+    "text": "Generate a medium Class 11 Mathematics question: Find all the points of local maxima and local minima for the function f(x) = x\u00b3 - 6x\u00b2 + 9x - 8.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: medium | Marks: 3 | Question: Find all the points of local maxima and local minima for the function f(x) = x\u00b3 - 6x\u00b2 + 9x - 8.<|endoftext|>"
+  },
+  {
+    "text": "Generate a medium Class 11 Mathematics question: An unbiased die is thrown again and again until three sixes are obtained. Find the probability of obtaining a third six in the sixth throw of the die.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: medium | Marks: 3 | Question: An unbiased die is thrown again and again until three sixes are obtained. Find the probability of obtaining a third six in the sixth throw of the die.<|endoftext|>"
+  },
+  {
+    "text": "Generate a medium Class 11 Mathematics question: An asset costs \u20b9 4,50,000 with an estimated useful life of 5 years and a scrap value of \u20b9 1,00,000. Using linear depreciation method, find the annual depreciation of the asset and construct a yearly depreciation schedule. OR Amrita bought a car worth \u20b9 12,50,000 and makes a down payment of \u20b9 3,00,000. The balance amount is to be paid in 4 years by equal monthly instalments at an interest rate of 15% p.a. Find the EMI that Amrita has to pay for the car. {Given (1\u00b70125)\u207b\u2074\u2078 = 0\u00b75508565)}.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: medium | Marks: 3 | Question: An asset costs \u20b9 4,50,000 with an estimated useful life of 5 years and a scrap value of \u20b9 1,00,000. Using linear depreciation method, find the annual depreciation of the asset and construct a yearly depreciation schedule. OR Amrita bought a car worth \u20b9 12,50,000 and makes a down payment of \u20b9 3,00,000. The balance amount is to be paid in 4 years by equal monthly instalments at an interest rate of 15% p.a. Find the EMI that Amrita has to pay for the car. {Given (1\u00b70125)\u207b\u2074\u2078 = 0\u00b75508565)}.<|endoftext|>"
+  },
+  {
+    "text": "Generate a medium Class 11 Mathematics question: Maximise z = 300x + 190y subject to constraints : x + y \u2264 24, 2x + y \u2264 32, x \u2265 0, y \u2265 0.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: medium | Marks: 3 | Question: Maximise z = 300x + 190y subject to constraints : x + y \u2264 24, 2x + y \u2264 32, x \u2265 0, y \u2265 0.<|endoftext|>"
+  },
+  {
+    "text": "Generate a difficult Class 11 Mathematics question: Find the equation of the parabola which is symmetrical about the x-axis whose vertex is at origin and passes through the point (2, -3).<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: difficult | Marks: 4 | Question: Find the equation of the parabola which is symmetrical about the x-axis whose vertex is at origin and passes through the point (2, -3).<|endoftext|>"
+  },
+  {
+    "text": "Generate a difficult Class 11 Mathematics question: Find the equation of the ellipse, with major axis along the x-axis and passing through the points (4, 3) and (-1, 4).<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: difficult | Marks: 4 | Question: Find the equation of the ellipse, with major axis along the x-axis and passing through the points (4, 3) and (-1, 4).<|endoftext|>"
+  },
+  {
+    "text": "Generate a difficult Class 11 Mathematics question: Define a relation R on the set of natural numbers by R = {(x, y): y = x + 5, x is a natural number < 4, x,y \u2208 N}. Write R as roster form, write domain and range of R.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: difficult | Marks: 4 | Question: Define a relation R on the set of natural numbers by R = {(x, y): y = x + 5, x is a natural number < 4, x,y \u2208 N}. Write R as roster form, write domain and range of R.<|endoftext|>"
+  },
+  {
+    "text": "Generate a difficult Class 11 Mathematics question: A function f is defined by f(x)=2x-5. Write down the values of (i) f(0) (ii) f(-7) (iii) f(3).<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: difficult | Marks: 4 | Question: A function f is defined by f(x)=2x-5. Write down the values of (i) f(0) (ii) f(-7) (iii) f(3).<|endoftext|>"
+  },
+  {
+    "text": "Generate a difficult Class 11 Mathematics question: If in two circles, arcs of the same length subtend angles 60\u00b0 and 75\u00b0 at the centre, find the ratios of radii.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: difficult | Marks: 4 | Question: If in two circles, arcs of the same length subtend angles 60\u00b0 and 75\u00b0 at the centre, find the ratios of radii.<|endoftext|>"
+  },
+  {
+    "text": "Generate a difficult Class 11 Mathematics question: Find the values of sin x, cos x, sec x if tan x = -5/12, x lies in the second quadrant.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: difficult | Marks: 4 | Question: Find the values of sin x, cos x, sec x if tan x = -5/12, x lies in the second quadrant.<|endoftext|>"
+  },
+  {
+    "text": "Generate a difficult Class 11 Mathematics question: Show that tan 3x tan 2x tan x = tan 3x \u2013 tan x \u2013 tan 2x.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: difficult | Marks: 4 | Question: Show that tan 3x tan 2x tan x = tan 3x \u2013 tan x \u2013 tan 2x.<|endoftext|>"
+  },
+  {
+    "text": "Generate a difficult Class 11 Mathematics question: Show that cos 6x = 32 cos\u2076 x \u2013 48 cos\u2074 x + 18 cos\u00b2 x \u2013 1.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: difficult | Marks: 4 | Question: Show that cos 6x = 32 cos\u2076 x \u2013 48 cos\u2074 x + 18 cos\u00b2 x \u2013 1.<|endoftext|>"
+  },
+  {
+    "text": "Generate a difficult Class 11 Mathematics question: How many words with or without meaning can be made from the letters of the word MONDAY, assuming that no letter is repeated if (i) 4 letters are used at a time (ii) All letters used at a time and, (iii) All the letters are used but first letter is a vowel.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: difficult | Marks: 4 | Question: How many words with or without meaning can be made from the letters of the word MONDAY, assuming that no letter is repeated if (i) 4 letters are used at a time (ii) All letters used at a time and, (iii) All the letters are used but first letter is a vowel.<|endoftext|>"
+  },
+  {
+    "text": "Generate a difficult Class 11 Mathematics question: In how many ways can the letters of the word PERMUTATIONS be arranged if there are always 4 letters between P and S.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: difficult | Marks: 4 | Question: In how many ways can the letters of the word PERMUTATIONS be arranged if there are always 4 letters between P and S.<|endoftext|>"
+  },
+  {
+    "text": "Generate a difficult Class 11 Mathematics question: Prove that \u207fC\u1d63 + \u207fC\u1d63\u208b\u2081 = \u207f\u207a\u00b9C\u1d63.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: difficult | Marks: 4 | Question: Prove that \u207fC\u1d63 + \u207fC\u1d63\u208b\u2081 = \u207f\u207a\u00b9C\u1d63.<|endoftext|>"
+  },
+  {
+    "text": "Generate a difficult Class 11 Mathematics question: Insert 3 Arithmetic Means between 8 and 24.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: difficult | Marks: 4 | Question: Insert 3 Arithmetic Means between 8 and 24.<|endoftext|>"
+  },
+  {
+    "text": "Generate a difficult Class 11 Mathematics question: When two events are called \u2018Mutually Exclusive\u2019 events? Represent two mutually exclusive sets A and B on a Venn diagram. What were these sets called in set theory parlance.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: difficult | Marks: 4 | Question: When two events are called \u2018Mutually Exclusive\u2019 events? Represent two mutually exclusive sets A and B on a Venn diagram. What were these sets called in set theory parlance.<|endoftext|>"
+  },
+  {
+    "text": "Generate a difficult Class 11 Mathematics question: Write the simplified form for the given Sine series: Sin(A) + Sin(A+d) + Sin(A+2d) + ... + Sin(A + (n - 1)d = ___ . Give the proof for above equation.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: difficult | Marks: 4 | Question: Write the simplified form for the given Sine series: Sin(A) + Sin(A+d) + Sin(A+2d) + ... + Sin(A + (n - 1)d = ___ . Give the proof for above equation.<|endoftext|>"
+  },
+  {
+    "text": "Generate a difficult Class 11 Mathematics question: Plot the graph of quadratic polynomial, y = x\u00b2 - 2x + 1 and represent the solution for same.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: difficult | Marks: 4 | Question: Plot the graph of quadratic polynomial, y = x\u00b2 - 2x + 1 and represent the solution for same.<|endoftext|>"
+  },
+  {
+    "text": "Generate a difficult Class 11 Mathematics question: If x\u00b2 - bx + 4 = 0 has two real roots and vertex lies on right side of y-axis. Then find the minimum integral value of b to satisfy the above condition.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: difficult | Marks: 4 | Question: If x\u00b2 - bx + 4 = 0 has two real roots and vertex lies on right side of y-axis. Then find the minimum integral value of b to satisfy the above condition.<|endoftext|>"
+  },
+  {
+    "text": "Generate a difficult Class 11 Mathematics question: In the expansion of (a + b)\u207f, the ratio of the coefficients of three consecutive terms is 1:3:5. Find n and the order of the three terms.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: difficult | Marks: 4 | Question: In the expansion of (a + b)\u207f, the ratio of the coefficients of three consecutive terms is 1:3:5. Find n and the order of the three terms.<|endoftext|>"
+  },
+  {
+    "text": "Generate a difficult Class 11 Mathematics question: Find the sum of the sequence a_n = 5n + 4 for first 15 terms.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: difficult | Marks: 4 | Question: Find the sum of the sequence a_n = 5n + 4 for first 15 terms.<|endoftext|>"
+  },
+  {
+    "text": "Generate a difficult Class 11 Mathematics question: If first term of a Harmonic progression is 1 and third term is 9. Then find the 15th term of the same progression.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: difficult | Marks: 4 | Question: If first term of a Harmonic progression is 1 and third term is 9. Then find the 15th term of the same progression.<|endoftext|>"
+  },
+  {
+    "text": "Generate a difficult Class 11 Mathematics question: Prove that number of ways of selecting 3 members from 10 members is equal to number of ways of selecting 7 members from 10 members.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: difficult | Marks: 4 | Question: Prove that number of ways of selecting 3 members from 10 members is equal to number of ways of selecting 7 members from 10 members.<|endoftext|>"
+  },
+  {
+    "text": "Generate a difficult Class 11 Mathematics question: Find whether the points A(-2,3,5), B(1,2,3) and C(7,0,1) are collinear using: Distance formula and Section formula.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: difficult | Marks: 4 | Question: Find whether the points A(-2,3,5), B(1,2,3) and C(7,0,1) are collinear using: Distance formula and Section formula.<|endoftext|>"
+  },
+  {
+    "text": "Generate a difficult Class 11 Mathematics question: The vertices of a tetrahedron are A(-2,3,4), B(3,-4,2), C(2,-5,2) and D(a,b,c). The centroid of the tetrahedron is (0, -1, 5/2). Find the value of a + b - c.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: difficult | Marks: 4 | Question: The vertices of a tetrahedron are A(-2,3,4), B(3,-4,2), C(2,-5,2) and D(a,b,c). The centroid of the tetrahedron is (0, -1, 5/2). Find the value of a + b - c.<|endoftext|>"
+  },
+  {
+    "text": "Generate a difficult Class 11 Mathematics question: A cistern has three pipes A, B and C. Pipes A and B are inlet pipes whereas C is an outlet pipe. Pipes A and B can fill the cistern separately in 3 hours and 4 hours respectively; while pipe C can empty the completely filled cistern in 1 hour. If the pipes A, B and C are opened in order at 5, 6 and 7 a.m. respectively, at what time will the cistern be empty?<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: difficult | Marks: 5 | Question: A cistern has three pipes A, B and C. Pipes A and B are inlet pipes whereas C is an outlet pipe. Pipes A and B can fill the cistern separately in 3 hours and 4 hours respectively; while pipe C can empty the completely filled cistern in 1 hour. If the pipes A, B and C are opened in order at 5, 6 and 7 a.m. respectively, at what time will the cistern be empty?<|endoftext|>"
+  },
+  {
+    "text": "Generate a difficult Class 11 Mathematics question: Find all the points of local maxima and local minima of the function: f(x) = - (x\u2074)/4 - 8x\u00b3 - (45x\u00b2)/2 + 105. OR Find the intervals in which the following function f is strictly increasing or strictly decreasing: f(x) = 20 - 9x + 6x\u00b2 - x\u00b3.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: difficult | Marks: 5 | Question: Find all the points of local maxima and local minima of the function: f(x) = - (x\u2074)/4 - 8x\u00b3 - (45x\u00b2)/2 + 105. OR Find the intervals in which the following function f is strictly increasing or strictly decreasing: f(x) = 20 - 9x + 6x\u00b2 - x\u00b3.<|endoftext|>"
+  },
+  {
+    "text": "Generate a difficult Class 11 Mathematics question: Let X denote the number of hours a Class 12 student studies during a randomly selected school day. The probability that X can take the values x_i, for an unknown constant \u2018k\u2019: P(X = x_i) = { k * x_i if x_i = 0, 1, 2; 5 - k * x_i if x_i = 3, 4 } (i) Find the value of k. (ii) Determine the probability that the student studied for at least 2 hours. (iii) Determine the probability that the student studied for at most 2 hours. OR A river near a small town floods and overflows twice in every 10 years on an average. Assuming that the Poisson distribution is appropriate, what is the mean expectation? Also, calculate the probability of 3 or less overflows and floods in a 10-year interval. [Given e\u207b\u00b2 = 0\u00b713534].<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: difficult | Marks: 5 | Question: Let X denote the number of hours a Class 12 student studies during a randomly selected school day. The probability that X can take the values x_i, for an unknown constant \u2018k\u2019: P(X = x_i) = { k * x_i if x_i = 0, 1, 2; 5 - k * x_i if x_i = 3, 4 } (i) Find the value of k. (ii) Determine the probability that the student studied for at least 2 hours. (iii) Determine the probability that the student studied for at most 2 hours. OR A river near a small town floods and overflows twice in every 10 years on an average. Assuming that the Poisson distribution is appropriate, what is the mean expectation? Also, calculate the probability of 3 or less overflows and floods in a 10-year interval. [Given e\u207b\u00b2 = 0\u00b713534].<|endoftext|>"
+  },
+  {
+    "text": "Generate a difficult Class 11 Mathematics question: Amrita buys a car for which she makes a down payment of \u20b9 2,50,000 and the balance is to be paid in 2 years by monthly instalments of \u20b9 25,448 each. If the financer charges interest at the rate of 20% p.a, find the actual price of the car. [Given (1 + 20/1200)\u207b\u00b2\u2074 = 0.67253].<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: difficult | Marks: 5 | Question: Amrita buys a car for which she makes a down payment of \u20b9 2,50,000 and the balance is to be paid in 2 years by monthly instalments of \u20b9 25,448 each. If the financer charges interest at the rate of 20% p.a, find the actual price of the car. [Given (1 + 20/1200)\u207b\u00b2\u2074 = 0.67253].<|endoftext|>"
+  },
+  {
+    "text": "Generate a difficult Class 11 Mathematics question: Using matrix method, solve the following system of equations for x, y and z: x - y + z = 4; 2x + y - 3z = 0; x + y + z = 2.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: difficult | Marks: 5 | Question: Using matrix method, solve the following system of equations for x, y and z: x - y + z = 4; 2x + y - 3z = 0; x + y + z = 2.<|endoftext|>"
+  },
+  {
+    "text": "Generate a difficult Class 11 Mathematics question: Divide a number 15 into two parts such that the square of one part multiplied with the cube of the other part is maximum. OR Find a point on the curve y\u00b2 = 2x which is nearest to the point (1, 4).<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: difficult | Marks: 5 | Question: Divide a number 15 into two parts such that the square of one part multiplied with the cube of the other part is maximum. OR Find a point on the curve y\u00b2 = 2x which is nearest to the point (1, 4).<|endoftext|>"
+  },
+  {
+    "text": "Generate a difficult Class 11 Mathematics question: Fit a straight line trend by method of least squares to the following data and find the trend values: Year: 2010, 2012, 2013, 2014, 2015, 2016, 2019; Sales (in lakh \u20b9): 65, 68, 70, 72, 75, 67, 73.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: difficult | Marks: 5 | Question: Fit a straight line trend by method of least squares to the following data and find the trend values: Year: 2010, 2012, 2013, 2014, 2015, 2016, 2019; Sales (in lakh \u20b9): 65, 68, 70, 72, 75, 67, 73.<|endoftext|>"
+  },
+  {
+    "text": "Generate a difficult Class 11 Mathematics question: Define Compound Annual Growth Rate (CAGR) and give the formula for calculating CAGR. Using the formula calculate the CAGR for Vikas's investment: Vikas invested \u20b9 10,000 in a stock of a company for 6 years. The value of his investment at the end of each year is given: Year 1: \u20b9 11,000; Year 2: \u20b9 11,500; Year 3: \u20b9 11,650; Year 4: \u20b9 11,800; Year 5: \u20b9 12,200; Year 6: \u20b9 14,000. [Use (1\u00b74)^(1/6) = 1\u00b7058].<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: difficult | Marks: 5 | Question: Define Compound Annual Growth Rate (CAGR) and give the formula for calculating CAGR. Using the formula calculate the CAGR for Vikas's investment: Vikas invested \u20b9 10,000 in a stock of a company for 6 years. The value of his investment at the end of each year is given: Year 1: \u20b9 11,000; Year 2: \u20b9 11,500; Year 3: \u20b9 11,650; Year 4: \u20b9 11,800; Year 5: \u20b9 12,200; Year 6: \u20b9 14,000. [Use (1\u00b74)^(1/6) = 1\u00b7058].<|endoftext|>"
+  },
+  {
+    "text": "Generate a difficult Class 11 Mathematics question: What is the number of ways of choosing 4 cards from a pack of 52 playing cards? In how many of these: a. four cards are of same suit. b. cards are of same colour. c. two are red cards and two are black cards. d. cards are of black colour.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: difficult | Marks: 6 | Question: What is the number of ways of choosing 4 cards from a pack of 52 playing cards? In how many of these: a. four cards are of same suit. b. cards are of same colour. c. two are red cards and two are black cards. d. cards are of black colour.<|endoftext|>"
+  },
+  {
+    "text": "Generate a difficult Class 11 Mathematics question: Find the solution graphically for the following system of inequalities: x \u2265 0, 4x + 5y \u2265 20, 2x + y \u2264 8.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: difficult | Marks: 6 | Question: Find the solution graphically for the following system of inequalities: x \u2265 0, 4x + 5y \u2265 20, 2x + y \u2264 8.<|endoftext|>"
+  },
+  {
+    "text": "Generate a difficult Class 11 Mathematics question: Solve the following: a) What are harmonic conjugates? b) Calculate the ratio in which P(2,3,4) divides the line joining of A(3,-2,2), B(6, -17, -4). c) Write the harmonic conjugate of point P in (b).<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: difficult | Marks: 6 | Question: Solve the following: a) What are harmonic conjugates? b) Calculate the ratio in which P(2,3,4) divides the line joining of A(3,-2,2), B(6, -17, -4). c) Write the harmonic conjugate of point P in (b).<|endoftext|>"
+  },
+  {
+    "text": "Generate a difficult Class 11 Mathematics question: If (x + iy)\u00b3 = u + iv then show that u/x + v/y = 4(x\u00b2 - y\u00b2).<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: difficult | Marks: 6 | Question: If (x + iy)\u00b3 = u + iv then show that u/x + v/y = 4(x\u00b2 - y\u00b2).<|endoftext|>"
+  },
+  {
+    "text": "Generate a difficult Class 11 Mathematics question: If a, b, c are three consecutive terms of an A.P and x, y, z are three consecutive terms of G.P. then prove that x^(b-c) * y^(c-a) * z^(a-b) = 1.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: difficult | Marks: 6 | Question: If a, b, c are three consecutive terms of an A.P and x, y, z are three consecutive terms of G.P. then prove that x^(b-c) * y^(c-a) * z^(a-b) = 1.<|endoftext|>"
+  },
+  {
+    "text": "Generate a difficult Class 11 Mathematics question: Find the number of the words with or without meaning which can be made using all the letters of the word AGAIN. If these words are written as in a dictionary, what will be the 50th word.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: difficult | Marks: 6 | Question: Find the number of the words with or without meaning which can be made using all the letters of the word AGAIN. If these words are written as in a dictionary, what will be the 50th word.<|endoftext|>"
+  },
+  {
+    "text": "Generate a difficult Class 11 Mathematics question: Solve 2 cos\u00b2 x + 3 sin x = 0.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: difficult | Marks: 6 | Question: Solve 2 cos\u00b2 x + 3 sin x = 0.<|endoftext|>"
+  },
+  {
+    "text": "Generate a difficult Class 11 Mathematics question: In a survey of 60 people, it was found that 25 people read newspaper H, 26 read newspaper T, 26 read newspaper I, 9 read both H and I, 11 read H and T, 8 read both T and I, 3 read all three newspapers. Find the number of people who read at least one of the newspapers.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: difficult | Marks: 6 | Question: In a survey of 60 people, it was found that 25 people read newspaper H, 26 read newspaper T, 26 read newspaper I, 9 read both H and I, 11 read H and T, 8 read both T and I, 3 read all three newspapers. Find the number of people who read at least one of the newspapers.<|endoftext|>"
+  },
+  {
+    "text": "Generate a difficult Class 11 Mathematics question: A rod AB of length 15 cm rests in between two coordinate axes in such a way that the end point A lies on the x-axis and end B lies on the y-axis. A point P(x, y) is taken on the rod in such a way that AP = 6 cm. Find the locus of P.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: difficult | Marks: 6 | Question: A rod AB of length 15 cm rests in between two coordinate axes in such a way that the end point A lies on the x-axis and end B lies on the y-axis. A point P(x, y) is taken on the rod in such a way that AP = 6 cm. Find the locus of P.<|endoftext|>"
+  },
+  {
+    "text": "Generate a difficult Class 11 Mathematics question: An equilateral triangle is inscribed in the parabola y\u00b2 = 4ax, where one vertex is at the vertex of the parabola. Find the length of the side of the triangle.<|endoftext|>"
+  },
+  {
+    "text": "Difficulty: difficult | Marks: 6 | Question: An equilateral triangle is inscribed in the parabola y\u00b2 = 4ax, where one vertex is at the vertex of the parabola. Find the length of the side of the triangle.<|endoftext|>"
+  }
+]
